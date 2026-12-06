@@ -31,7 +31,7 @@ export LEADSETS_KEY=ls_live_…
 npx tsx recipes/build_icp_list.ts
 ```
 
-At public launch on 10 December 2026, the free plan will be 1,000 enrichments plus 100 search records, no card, one time. Until then, join the waitlist. Paid plans are a flat monthly price with fair-use limits per five hours and per week. Call `ls.usage.get()` (or the `get_usage` MCP tool) before a large run. See [pricing](https://www.leadsets.ai/pricing) and [How Leadsets fair-use limits work](https://telegra.ph/How-Leadsets-fair-use-limits-work-5-hour-and-weekly-windows-11-20).
+At public launch on 10 December 2026, the free plan will be 1,000 enrichments plus 100 search records, no card, one time. Until then, join the waitlist. Paid plans are a flat monthly price with fair-use limits per eight hours and per week. Call `ls.usage.get()` (or the `get_usage` MCP tool) before a large run. See [pricing](https://www.leadsets.ai/pricing) and [How Leadsets fair-use limits work](https://telegra.ph/How-Leadsets-fair-use-limits-work-5-hour-and-weekly-windows-11-20).
 
 Email statuses are verified, catch-all, unknown and invalid. Uncertain results are not rounded up. Keep the receipt fields (`match_reasons`, `status`, `checked_at`, `request_id`) in your output.
 
